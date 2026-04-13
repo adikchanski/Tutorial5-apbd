@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "fiAflz1Nsmk=",
+  "success": true,
+  "projectFilePath": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalAppConsumer/LegacyRenewalAppConsumer.csproj",
+  "expectedPackageFiles": [
+    "/Users/adikchanski/.nuget/packages/microsoft.netcore.app.ref/8.0.17/microsoft.netcore.app.ref.8.0.17.nupkg.sha512",
+    "/Users/adikchanski/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.17/microsoft.aspnetcore.app.ref.8.0.17.nupkg.sha512",
+    "/Users/adikchanski/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.17/microsoft.netcore.app.host.osx-arm64.8.0.17.nupkg.sha512"
+  ],
+  "logs": []
+}

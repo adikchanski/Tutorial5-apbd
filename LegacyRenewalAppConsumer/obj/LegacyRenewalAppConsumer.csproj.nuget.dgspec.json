@@ -1,0 +1,154 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalAppConsumer/LegacyRenewalAppConsumer.csproj": {}
+  },
+  "projects": {
+    "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalApp/LegacyRenewalApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalApp/LegacyRenewalApp.csproj",
+        "projectName": "LegacyRenewalApp",
+        "projectPath": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalApp/LegacyRenewalApp.csproj",
+        "packagesPath": "/Users/adikchanski/.nuget/packages/",
+        "outputPath": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalApp/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/adikchanski/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/adikchanski/.dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalAppConsumer/LegacyRenewalAppConsumer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalAppConsumer/LegacyRenewalAppConsumer.csproj",
+        "projectName": "LegacyRenewalAppConsumer",
+        "projectPath": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalAppConsumer/LegacyRenewalAppConsumer.csproj",
+        "packagesPath": "/Users/adikchanski/.nuget/packages/",
+        "outputPath": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalAppConsumer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/adikchanski/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalApp/LegacyRenewalApp.csproj": {
+                "projectPath": "/Users/adikchanski/Downloads/zadanie_refactoring_renewal/LegacyRenewalApp/LegacyRenewalApp.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.osx-arm64",
+              "version": "[8.0.17, 8.0.17]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.17, 8.0.17]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/adikchanski/.dotnet/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
